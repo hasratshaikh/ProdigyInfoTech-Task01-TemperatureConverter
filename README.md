@@ -22,8 +22,6 @@ The application allows users to enter a temperature, select the original measure
 
 - Python
 - Flask (Python Web Framework)
-- HTML
-- CSS
 
 ## 📂 Project Structure
 
